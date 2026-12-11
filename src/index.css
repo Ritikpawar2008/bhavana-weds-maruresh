@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #F4EBDD;
+  --color-ivory-soft: #FAF5EC;
+  --color-ivory-warm: #E9DAC4;
+  --color-terracotta: #A94D29;
+  --color-maroon: #6F281F;
+  --color-gold: #C49A51;
+  --color-gold-light: #E2C58A;
+  --color-wood: #542F20;
+  --color-wood-dark: #341A10;
+
+  --font-serif: "Tiro Devanagari Marathi", "Noto Serif Devanagari", Georgia, serif;
+  --font-sans: "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+    background-color: #24150F;
+    font-family: var(--font-sans);
+    color: #542F20;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: clip;
+    background-color: #24150F;
+    font-family: var(--font-sans);
+    line-height: 1.7;
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: var(--font-serif);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Subtle organic parchment grain overlay using pure inline SVG filter */
+.parchment-surface {
+  background-color: #F4EBDD;
+  background-image:
+    radial-gradient(ellipse at 50% 0%, rgba(196, 154, 81, 0.10) 0%, transparent 65%),
+    radial-gradient(ellipse at 50% 100%, rgba(169, 77, 41, 0.06) 0%, transparent 65%),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.032'/%3E%3C/svg%3E");
+}
+
+/* Rich teakwood carved plank texture */
+.wood-grain {
+  background-color: #462518;
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      rgba(30, 14, 8, 0.22) 0px,
+      rgba(30, 14, 8, 0.22) 2px,
+      transparent 2px,
+      transparent 16px
+    ),
+    radial-gradient(circle at 50% 35%, rgba(196, 154, 81, 0.14) 0%, rgba(35, 16, 10, 0.72) 100%);
+}
+
+/* Paithani-inspired geometric woven border pattern */
+.paithani-border-strip {
+  height: 12px;
+  background-color: #6F281F;
+  background-image:
+    linear-gradient(135deg, #C49A51 25%, transparent 25%),
+    linear-gradient(225deg, #C49A51 25%, transparent 25%),
+    linear-gradient(45deg, #A94D29 25%, transparent 25%),
+    linear-gradient(315deg, #A94D29 25%, #6F281F 25%);
+  background-position: 6px 0, 6px 0, 0 0, 0 0;
+  background-size: 12px 12px;
+  background-repeat: repeat-x;
+}
+
+/* Perspective for realistic 3D Wada doors */
+.wada-perspective {
+  perspective: 1400px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+/* Ensure crisp touch targets and Devanagari rendering */
+.devanagari-numeral {
+  font-family: var(--font-serif);
+  font-variant-numeric: lining-nums;
+}
+
+/* Custom subtle scrollbar inside phone view */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: #24150F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #8B6334;
+  border-radius: 9999px;
+}
