@@ -32,6 +32,8 @@ export interface GalleryPhotoConfig {
   alt: string;
   caption: string;
   tag: string;
+  width?: number;
+  height?: number;
   isPlaceholder?: boolean;
 }
 

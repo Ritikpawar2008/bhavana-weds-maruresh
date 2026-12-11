@@ -1,8 +1,3 @@
-import eventReceptionImg from '../assets/event-reception.jpg';
-import gallery1Img from '../assets/gallery-1.jpg';
-import gallery2Img from '../assets/gallery-2.jpg';
-import gallery4Img from '../assets/gallery-4.jpg';
-import storyMeetingImg from '../assets/story-meeting.jpg';
 import { WeddingConfig } from '../types/wedding';
 
 /**
@@ -136,47 +131,52 @@ export const weddingConfig: WeddingConfig = {
 
   gallerySection: {
     heading: 'गॅलरी',
-    subtitle: 'मंगलमय स्नेहाच्या पाच अनमोल झलका',
+    subtitle: 'भावना आणि मयुरेश यांच्या स्नेहमय आठवणी',
     photos: [
       {
         id: 'g1',
-        src: gallery1Img,
-        alt: 'तात्पुरते नमुना छायाचित्र ०१',
-        caption: 'नमुना छायाचित्र ०१',
+        src: '/images/gallery/photo-1.jpg',
+        alt: 'भावना आणि मयुरेश आनंदाने हात उंचावून नृत्य करतानाचे छायाचित्र',
+        caption: 'आनंदोत्सव आणि नव्या प्रवासाचा सोहळा',
         tag: 'क्षण ०१',
-        isPlaceholder: true,
+        width: 682,
+        height: 1024,
       },
       {
         id: 'g2',
-        src: gallery2Img,
-        alt: 'तात्पुरते नमुना छायाचित्र ०२',
-        caption: 'नमुना छायाचित्र ०२',
+        src: '/images/gallery/photo-2.jpg',
+        alt: 'राजेशाही आसनावर बसून स्मितहास्य करणारे भावना आणि मयुरेश',
+        caption: 'सस्नेह दृष्टी आणि गोड स्मित',
         tag: 'क्षण ०२',
-        isPlaceholder: true,
+        width: 682,
+        height: 1024,
       },
       {
         id: 'g3',
-        src: gallery4Img,
-        alt: 'तात्पुरते नमुना छायाचित्र ०३',
-        caption: 'नमुना छायाचित्र ०३',
+        src: '/images/gallery/photo-3.jpg',
+        alt: 'साखरपुड्याच्या व्यासपीठावर मयुरेश भावनाला अंगठी घालतानाचे छायाचित्र',
+        caption: 'साखरपुड्याचा अविस्मरणीय क्षण',
         tag: 'क्षण ०३',
-        isPlaceholder: true,
+        width: 1024,
+        height: 682,
       },
       {
         id: 'g4',
-        src: storyMeetingImg,
-        alt: 'तात्पुरते नमुना छायाचित्र ०४',
-        caption: 'नमुना छायाचित्र ०४',
+        src: '/images/gallery/photo-4.jpg',
+        alt: 'फुलांच्या सजावटीखाली हात हातात घेऊन उभे असलेले भावना आणि मयुरेश',
+        caption: 'साथ जन्मभराची, विश्वास आयुष्यभराचा',
         tag: 'क्षण ०४',
-        isPlaceholder: true,
+        width: 682,
+        height: 1024,
       },
       {
         id: 'g5',
-        src: eventReceptionImg,
-        alt: 'तात्पुरते नमुना छायाचित्र ०५',
-        caption: 'नमुना छायाचित्र ०५',
+        src: '/images/gallery/photo-5.jpg',
+        alt: 'हिरवळीच्या पार्श्वभूमीवर एकमेकांकडे पाहून हसणारे भावना आणि मयुरेश',
+        caption: 'प्रसन्न निसर्ग आणि दोन मनांचा मिलाप',
         tag: 'क्षण ०५',
-        isPlaceholder: true,
+        width: 682,
+        height: 1024,
       },
     ],
   },
